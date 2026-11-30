@@ -1,6 +1,3 @@
-# section8-deal-analyzer
-
-
 # 🏘️ Section 8 Deal Analyzer
 
 A small Streamlit app that helps you quickly analyze potential Section 8 rental deals by combining:
@@ -50,19 +47,20 @@ section8-deal-analyzer/
 │   └─ hud_rent_by_zip.csv# Parsed HUD rent table (optional, generated)
 ├─ requirements.txt
 └─ README.md
+```
 
+---
 
+## ▶️ Run it
 
-
-git clone https://github.com/<rafayelmirijanyan1997>/section8-deal-analyzer.git
+```bash
+git clone https://github.com/rafayelmirijanyan1997/section8-deal-analyzer.git
 cd section8-deal-analyzer
 
-# (Optional) create venv
+# (Optional) create a virtual environment
 python -m venv venv
 source venv/bin/activate    # Windows: venv\Scripts\activate
 
 pip install -r requirements.txt
-
-
-
 streamlit run app.py
+```
